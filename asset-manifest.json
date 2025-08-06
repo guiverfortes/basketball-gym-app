@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/basketball-gym-app/static/css/main.e6c13ad2.css",
+    "main.js": "/basketball-gym-app/static/js/main.c404099a.js",
+    "static/js/453.95485f12.chunk.js": "/basketball-gym-app/static/js/453.95485f12.chunk.js",
+    "service-worker.js": "/basketball-gym-app/service-worker.js",
+    "index.html": "/basketball-gym-app/index.html",
+    "main.e6c13ad2.css.map": "/basketball-gym-app/static/css/main.e6c13ad2.css.map",
+    "main.c404099a.js.map": "/basketball-gym-app/static/js/main.c404099a.js.map",
+    "453.95485f12.chunk.js.map": "/basketball-gym-app/static/js/453.95485f12.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.c404099a.js"
+  ]
+}
